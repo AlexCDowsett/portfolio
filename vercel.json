@@ -1,10 +1,6 @@
 {
   "rewrites": [
     {
-      "source": "/CV",
-      "destination": "/CV.pdf"
-    },
-    {
       "source": "/CV-general",
       "destination": "/CV-general.pdf"
     },
@@ -16,7 +12,12 @@
   "redirects": [
     {
       "source": "/CV",
-      "destination": "/CV.pdf",
+      "destination": "/v3/alex-dowsett-cv.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/CV.pdf",
+      "destination": "/v3/alex-dowsett-cv.pdf",
       "permanent": true
     }
   ],
@@ -29,4 +30,4 @@
     "VITE_PERSONAL_NAME": "Alex Dowsett",
     "VITE_PORTFOLIO_TITLE": "Alex's Portfolio"
   }
-} 
+}
